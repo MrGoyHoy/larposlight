@@ -6,17 +6,21 @@ Record and replay mouse movements, clicks and keystrokes on Windows.
 
 [Choose a release](https://github.com/MrGoyHoy/larposlight/releases) and open **Assets** to find the application files. The automatic source archives contain only this repository’s documentation.
 
-## Getting started
+## What's new in 1.0.10
 
-Macros light is the new name for LarposLight. Version 1.0.9 introduces a dark toolbar with a red animated header and optional button labels. Existing recordings and shortcuts remain compatible.
+- Macros light now uses InputStudio.SDK 1.2.0 for recording and playback. Both downloads include .NET 8, so you can run the app without installing a separate runtime.
+- If the toolbar still has focus after the countdown, you have 15 seconds to select the target window. Press F12 to cancel.
+- Switching windows ends recording. Cancelling before capture or recording no events keeps your previous macro.
+- The input report now shows the SDK version, verification result and playback backend.
+- Your .mlmacro files still work. Export older macros again to use the new player in standalone EXEs.
 
-Choose one file for Windows 10 or 11 x64.
+## Downloads for Windows 10 and 11 x64
 
 - **Setup** installs Macros light for your Windows account.
 - **Standalone** runs directly without installation.
 
-Both executables are unsigned. No separate runtime is required.
+Both EXEs are unsigned. The first launch saves runtime files in your Windows user profile.
 
-Press **F8** to record, **F9** to play and **F12** to stop. Open Preferences to change the shortcuts, playback speed, repeat count and delay. Use **Show captions** to switch between labelled and compact views.
+Press **F8** to record, **F9** to play and **F12** to stop. Use **Preferences** to change the shortcuts, playback speed, repeat count and start delay.
 
 Each release includes SHA-256 checksums for its downloads.
